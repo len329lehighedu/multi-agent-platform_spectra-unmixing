@@ -1,0 +1,18 @@
+{# section: order=40 label="Unmix" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Unmix</p>
+      <h2>Guess first, then run NMF</h2>
+      <p class="sv-lead">Write your guess for the number of substances before the first result; the run button stays off until you choose one.</p>
+    </div>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Matched curves</h3><p>Each recovered curve is labelled with the true substance it matches (A, B or C); the true curves are dashed.</p></div>
+    <div class="sv-card"><h3>Per-substance error</h3><p>Shown as 1 minus shape correlation and relative L2 error.</p></div>
+    <div class="sv-card"><h3>Step view</h3><p>One fixed-seed fit is shown at each update step, with the marker on the current step.</p></div>
+  </div>
+  <div class="sv-callout">
+    <p>Pitfall: a curve matched to a different substance than you expect means the order or the match is arbitrary, not that the result is wrong.</p>
+  </div>
+</div>

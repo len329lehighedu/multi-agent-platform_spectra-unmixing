@@ -1,0 +1,26 @@
+{# section: order=20 label="Method" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>Every spectrum is a sum of substance spectra</h2>
+      <p class="sv-lead">Each measured spectrum is the sum of the substances' spectra, each weighted by its amount.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ D \approx C\,S^{T} \]</div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>What NMF does</h3><p>It searches for amounts C and spectra S that reproduce the table D, starting from random guesses and improving step by step. Every entry stays non-negative.</p></div>
+    <div class="sv-card"><h3>Choosing k</h3><p>Too few components merge substances; too many split one or fit noise.</p></div>
+    <div class="sv-card"><h3>Why PCA differs</h3><p>PCA components are orthogonal and can be negative, so they are not spectra.</p></div>
+  </div>
+  <div class="sv-callout"><h3>Hyperparameters</h3>
+    <ul>
+      <li><b>noise_sd</b>: the noise added to every entry.</li>
+      <li><b>k_ab</b>: the speed of A turning into B.</li>
+      <li><b>k_bc</b>: the speed of B turning into C.</li>
+      <li><b>band_width_nm</b>: how wide the spectral bands are, so how much they overlap.</li>
+      <li><b>n_components</b>: the number of substances NMF assumes.</li>
+      <li><b>shown_iterations</b>: how many update steps of NMF to show.</li>
+    </ul>
+  </div>
+</div>

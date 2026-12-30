@@ -1,0 +1,22 @@
+{# section: order=60 label="Check" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Check</p>
+      <h2>Judge whether a result can be trusted</h2>
+      <p class="sv-lead">The residual and the random starts use the k set in the Unmix tab (n_components), shown on this page.</p>
+    </div>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Residual</h3><p>Structure along wavelength or time means something is missing. The structure score (lag-1 autocorrelation, threshold 0.3) is a heuristic.</p></div>
+    <div class="sv-card"><h3>Random starts</h3><p>Equal errors give the same components up to order.</p></div>
+  </div>
+  <div class="sv-callout">
+    <ul>
+      <li>Pitfall 1: the answer is not unique; different solutions can fit equally well.</li>
+      <li>Pitfall 2: component order is arbitrary; the labels A, B, C come from matching to the truth.</li>
+      <li>Pitfall 3: high noise breaks the result; the per-substance error grows.</li>
+      <li>Pitfall 4: a better fit is not a better model; lower error does not prove k is right.</li>
+    </ul>
+  </div>
+</div>
